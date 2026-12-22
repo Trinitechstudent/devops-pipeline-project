@@ -8,7 +8,7 @@ def home():
     return """
     <h1>Trinitech DevOps CI/CD Pipeline1</h1>
     <p>Application Status: Running</p>
-    <p>Version: 1.666666</p>
+    <p>Version: 1.6</p>
     """
 
 
